@@ -16,6 +16,42 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-01</summary>
+
+## Release Date: 2026-12-01
+
+### Summary of Changes
+
+- Updated the Getting Started page to reflect the latest product terminology and improve content clarity. Refreshed the lab architecture diagram and upgraded the VM SKU from D4s v3 to D4s v5.
+
+### Infrastructure Changes
+
+- Updated the VM SKU from D4s v3 to D4s v5.
+
+### Content Changes
+
+- Refreshed the Getting Started page with the latest product terminology.
+- Reviewed and updated the introductory content for clarity and consistency.
+
+### Screenshot Updates
+
+- **Minor updates**: A few screenshots were refreshed to reflect the latest UI changes. Corresponding instruction text was reviewed and adjusted to match the updated visuals, ensuring consistency between steps and images.
+
+### Testing Notes
+
+- **Testing Date**: 2026-12-01
+
+Testing activities were carried out on the same date to validate the latest content, screenshots, and feature behavior.
+
+### Testing Scope
+
+- Performed complete end-to-end lab testing with the new content. Verified all instructions, interactions, and user flows with the latest UI. 
+- Updated the lab guide content and screenshots where necessary to ensure full compatibility with current platform behavior.
+
+----
+</details>
+
+<details>
   <summary>2026-11-02</summary>
 
 ## Release Date: 2026-11-02
