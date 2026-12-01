@@ -16,9 +16,9 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
-  <summary>2026-11-27</summary>
+  <summary>2026-11-26</summary>
 
-## Release Date: 2026-11-27
+## Release Date: 2026-11-26
 
 ### Summary of Changes
 
@@ -150,7 +150,7 @@ Added 53 new screenshots under `media/` to replace outdated images across Labs 1
 
 ### Testing Notes
 
-- **Testing Date:** 2026-11-27
+- **Testing Date:** 2026-11-26
 - **Testing Scope:** Checked that the updated instructions match the current VS Code GitHub Copilot Chat and GitHub Agents page UI. Confirmed the steps are in the correct order and their numbered callouts match the new screenshots. Verified that every image path in Labs 1–7 points to an existing file and that all new screenshots are referenced. Checked the formatting and terminology for consistency across all labs.
 
 ---
