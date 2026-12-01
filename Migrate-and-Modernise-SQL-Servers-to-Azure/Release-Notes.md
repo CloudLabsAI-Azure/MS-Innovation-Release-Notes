@@ -15,6 +15,63 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+ <summary>2026-11-30</summary>
+
+## Release Date: 2026-11-30
+
+### Summary of Changes
+
+- Updated the lab content to reflect the rename of Azure Migrate to Azure Catalyst in the Azure portal.
+
+### Infrastructure Changes
+
+- N/A
+
+### Content Changes
+
+- All lab guides, Getting Started page, and presentation: Updated Azure Migrate to Azure Catalyst for portal references. Appliance references remain as Azure Migrate.
+- Hands-on Lab 1 – Part A – Exercise 1 – Task 1 – Step 14: Added troubleshooting steps for the appliance VM start error.
+- Hands-on Lab 1: Updated the appliance VM name to AzureMigrateAppliance_v25.26.08.18.
+
+### Screenshot Updates
+
+- **Getting Started Page**
+ 
+  - Updated the architecture diagram to show Azure Catalyst.
+
+- **Hands-on Lab 1 – Part A , Task 1 :**
+
+  - Updated all Azure portal screenshots to show Azure Catalyst instead of Azure Migrate.
+  - Step 14: Added new screenshots for the appliance VM troubleshooting steps.
+
+- **Hands-on Lab 1 – Part B , Task 1 :** 
+
+  - Updated all Azure portal screenshots to match the new Azure Catalyst UI
+  
+- **Hands-on Lab 1 – Part C ,  Tasks 1 to 5**
+
+  - Updated all Azure portal screenshots to match the new Azure Catalyst UI, including the updated Execute migration workflow (Specify intent, Workloads, Target settings, and Compute tabs).
+
+- **Hands-on Lab 2 ,  Task 2**
+
+  - Updated the screenshots to match the latest SQL Server Management Studio 22 (SSMS) UI, including the sign-in screen, Import User Settings pop-up, and Connect dialog.
+
+### Testing Notes
+
+- **Testing Date**: 2026-11-30
+
+### Testing Scope
+
+- Azure Catalyst naming in the Azure portal steps across all lab guides, the Getting Started page, and the presentation.
+- Azure Migrate appliance steps, including the updated appliance VM name and the new troubleshooting steps for the VM start error.
+- Updated Azure portal screenshots in Hands-on Lab 1 (Parts A, B, and C) against the new Azure Catalyst UI.
+- Updated SSMS 22 screenshots in Hands-on Lab 2 – Task 2.
+- Step numbering, inject keys, and code block rendering across all lab guides.
+
+---
+</details>
+
+<details>
   <summary>2026-10-27</summary>
 
 ## Release Date: 2026-10-27

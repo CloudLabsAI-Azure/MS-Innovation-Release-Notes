@@ -16,6 +16,39 @@ This **page contains** detailed notes about the latest updates and modifications
 # Release Notes
 
 <details>
+<summary>2026-12-01</summary>
+
+### Release Date: 2026-12-01
+
+## Summary of Changes
+
+Updated the lab guide and notebooks to match the current Microsoft Foundry and Foundry IQ (Azure AI Search) experience. 
+
+## Infrastructure Changes
+
+- Updated the Python notebooks to reflect the latest Foundry IQ terminology.
+- Added a custom policy that limits Foundry model deployments in the lab resource group to gpt-5.4 and text-embedding-3-large, with a capacity cap of 50K TPM
+
+## Content Changes
+
+- Updated all lab exercises to the current product names, including Foundry IQ (Azure AI Search), Microsoft Foundry, and Microsoft Entra ID.
+- Removed the outdated reference to enabling the new portal in the Microsoft Foundry portal.
+- Updated the text in the Python notebooks to match the lab guide and what the code does. No code changes.
+
+## Screenshot Updates
+
+- Updated the screenshots to match the latest UI changes for all exercises.
+- Updated the Lab architecture diagrams. 
+
+## Testing Scope
+
+**Testing Date:** 2026-12-01
+
+- Validated the end-to-end lab flow and instructions across all labs against the current Microsoft Foundry and Foundry IQ (Azure AI Search) experience.
+
+</details>
+
+<details>
 <summary>2026-11-06</summary>
 
 ### Release Date: 2026-11-06

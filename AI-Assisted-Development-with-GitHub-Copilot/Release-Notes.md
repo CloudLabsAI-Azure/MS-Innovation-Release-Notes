@@ -16,6 +16,52 @@ This Page contains detailed notes about the latest updates and modifications mad
 
 # Release Notes
 
+<details>  
+  <summary>2026-12-01</summary>
+
+## Release Date: 2026-12-01
+
+### Summary of Changes
+
+Updated the lab guide to align with VS Code 1.148.0 Stable, reflecting the latest GitHub Copilot Agent experience, updated workflows, permission settings, and agent customization process.
+
+### Infrastructure Changes
+
+- Updated the Foundry resource name and model name, and pinned the VS Code installation to version **1.148.0** to ensure consistent deployment across lab environments.
+
+### Content Changes
+
+- Updated instructions for switching between Agent Mode and Ask Mode, and accessing Plan Mode using the `/plan` command.
+- Revised instructions for configuring Agent permissions, including Manual permissions, Assisted permissions, and Allow all.
+- Updated Autopilot mode instructions to reflect its availability under Agent Mode.
+- Revised the custom instruction file creation workflow using the Workspace Instructions option and `/create-instructions` command.
+- Updated the steps for generating, reviewing, and saving project-specific custom instructions.
+
+### Screenshot Updates
+
+- Refreshed screenshots to reflect the VS Code 1.148.0 interface.
+- Updated screenshots related to:
+  - Agent and Ask mode selection
+  - Plan mode workflow
+  - Agent permissions configuration
+  - Allow all permission selection
+  - Autopilot mode selection
+  - Agent Customizations and Instructions panel
+  - Workspace instruction file creation and editing
+
+### Testing Notes
+
+- Testing Date: 2026-11-30
+
+### Testing Scope
+
+Validated the updated VS Code installation and GitHub Copilot workflows against VS Code 1.148.0 Stable. Verified the updated Agent and Ask mode selection, Plan mode access, permission configuration options, Autopilot workflow, and custom instruction file creation process. Reviewed the updated lab instructions and screenshots to ensure they accurately reflect the current VS Code interface and provide clear guidance for learners.
+
+---
+</details>
+
+
+
 <details>
   <summary>2026-11-10</summary>
 

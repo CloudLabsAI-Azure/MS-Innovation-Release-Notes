@@ -16,7 +16,47 @@ This Page contains detailed notes about the latest updates and modifications mad
 `Email Support: cloudlabs-support@spektrasystems.com`
 
 # Release Notes
+<details>
 
+<summary>2026-11-30</summary>
+
+Release Date: 2026-11-30
+
+## Summary of Changes
+
+Enhanced the **Building with Azure Container Apps Sandboxes** lab to provide a more streamlined and learner-friendly experience. The lab content was restructured, expanded with additional validation and configuration steps, updated to reflect the latest workflow, and supplemented with comprehensive screenshots. Additional improvements were made to ensure successful policy configuration and protect sensitive information displayed in lab assets.
+
+## Infrastructure Changes
+
+- Updated the PowerShell script used in the lab environment to download and configure **Azure Container Apps (ACA)** components directly from the terminal, improving setup reliability and simplifying the learner experience.
+
+## Content Changes
+
+- Reorganized the lab structure into **Getting Started + five exercises** for improved learning progression.
+- Renamed and reordered exercises to better align with the end-to-end sandbox lifecycle experience.
+- Added detailed Azure sign-in, Temporary Access Pass (TAP), deployment, and role-assignment instructions.
+- Expanded hands-on activities covering sandbox creation, resource validation, networking, lifecycle management, snapshots, customization, managed identities, storage integration, and egress security.
+- Added additional validation and cleanup guidance throughout the lab.
+- Added an instruction in **Exercise 5 > Task 2 > Step 2** to create and use a **Demo API Key**, ensuring policy creation completes successfully and preventing failures during policy configuration.
+- Improved instructional clarity, navigation guidance, and learner validation checkpoints across all exercises.
+
+## Screenshot Update
+
+- Added and refreshed screenshots throughout the lab to align with the latest user experience.
+- Improved visual guidance for deployment, configuration, validation, and navigation steps.
+- Blurred sensitive information in screenshots to prevent exposure of confidential data and support security and privacy best practices.
+
+## Testing Notes
+
+**Testing Date**: 2026-11-30
+
+### Testing Scope
+
+Validation included infrastructure functionality, lab flow continuity, exercise sequencing, command execution, policy configuration scenarios, content accuracy, navigation flow, screenshot alignment, and overall learner experience verification.
+
+-------------
+
+</details>
 <details>
   <summary>2026-08-21</summary>
 
