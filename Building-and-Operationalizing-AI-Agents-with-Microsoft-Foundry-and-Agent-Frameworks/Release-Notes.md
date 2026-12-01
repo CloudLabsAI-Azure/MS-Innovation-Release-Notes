@@ -16,6 +16,59 @@ This Page contains detailed notes about the latest updates and modifications mad
 **This is a newly onboarded lab.**
 
 # Release Notes
+
+<details>
+<summary>2026-12-01</summary>
+
+## Release Date: 2026-12-01
+
+### Summary of Changes
+
+Updated the lab guides based on the latest review feedback and a complete end-to-end test of the lab. All review feedback items have been accommodated. All exercises now match the current Microsoft Foundry portal and Visual Studio Code experience, with helpful notes added where learners may need guidance and clear, updated screenshots.
+
+### Content Changes
+
+**Getting Started**
+- Lab Objectives and Explanation of Components: corrected titles and formatting.
+
+**Exercise 1**
+- All review feedback items for Exercise 1 accommodated.
+- Task 2, Step 3: Added a note on what to do if a cell keeps running on first execution.
+- Task 6, Step 10: Added Azure CLI sign-in steps (`az login`).
+- Task 6, Steps 18–19: Updated for the current portal and added the **Workflows** tab step.
+- Task 9: Corrected the task heading and rewrote Step 1 for the new **Tools > Foundry MCP Server (preview)** flow.
+
+**Exercise 2**
+- Task 2, Step 3: Added a note that the `False` output is expected.
+- Task 2, Step 10: Clarified where the approval input box appears and how to approve or revise the plan.
+- Task 3, Step 9: Removed the approval step (this workflow runs on its own) and added notes on expected output and run time.
+
+**Exercise 3**
+- Scenario: Rewritten to match the telemetry, evaluation and tool-call accuracy tasks.
+- Task 2, Step 13: Added a note on evaluation run time.
+- Task 3, Step 19: Corrected the evaluation name to **Banking Tool Call Accuracy Evaluation**.
+
+### Screenshot Updates
+
+- Replaced screenshots where the Microsoft Foundry portal or Visual Studio Code interface has changed.
+- Replaced small or blurry screenshots with sharp, easy-to-read images.
+- Blurred sensitive values such as subscription IDs, tenant IDs, project names, endpoints and report URLs.
+- Verified alignment between every updated screenshot and its step instructions.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-01
+
+  Performed a complete end-to-end run of the lab on a fresh environment.
+
+### Testing Scope
+
+- Completed full lab validation across all three exercises.
+- Verified all notebook cells, portal navigation, agents, workflows and evaluations.
+- Confirmed screenshot accuracy and content consistency with the current UI.
+
+</details>
+
 <details>
 <summary>2026-11-12</summary>
 
