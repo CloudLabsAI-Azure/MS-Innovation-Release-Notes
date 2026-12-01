@@ -16,6 +16,56 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-11-30</summary>
+
+## Release Date: 2026-11-30
+
+### Summary of Changes
+
+Moved the lab guide source from the **main** branch to the **ms-innovation** branch and re-registered the validation steps in Labs 01–06, so each Validation Check now shows the name of the task it validates. Retook 15 screenshots in Labs 01–06 to match the current Azure portal, corrected the Virtual network search term in Lab 01, updated the VM size in the Lab 03 note, and added a note in Lab 06 to open the IIS page over `http://`.
+
+### Infrastructure Changes
+
+In **Lab 03, Task 1, Step 3**, we will now use the **Standard_D4s_v5** VM size instead of **Standard_D4s_v3**.
+
+## Content Changes
+
+- **masterdoc.json**: all nine guide pages (intro.md, 0.md–6.md and conclusion.md) now load from the **ms-innovation** branch instead of **main**.
+- Lab 01, Task 1, Step 1: changed the portal search term and result from **Virtual networks** to **Virtual network**.
+- Lab 03, Task 1, Step 3: the note for when the VM size isn't in the list now says to select **Standard_D4s_v5** (previously **Standard_D4s_v3**).
+- Lab 06, Task 4, Step 2: added a note to use **`http://`** instead of **`https://`** when opening the VM's public IP address, to avoid an error loading the IIS page.
+- Lab 05, Task 1, Step 3 and Task 3, Step 2: indented the screenshots so they render inside their steps.
+- Removed the trailing newline at the end of the lab files (no visible change).
+
+### Screenshot Updates
+
+- Updated 15 screenshots to match the current Azure portal. New images use the `nov26-virtual-machine-compute-N.png` naming.
+- Lab 01, Task 1, Step 1: updated the screenshot (portal search for **Virtual network**).
+- Lab 01, Task 1, Step 2: updated the screenshot (**Virtual networks** page, **+ Create**).
+- Lab 01, Task 1, Step 3: updated the screenshot (**Create virtual network** Basics tab).
+- Lab 02, Task 1, Step 1: updated the screenshot (portal search for **Availability sets**).
+- Lab 02, Task 1, Step 2: updated the screenshot (**Availability sets** page, **+ Create**).
+- Lab 03, Task 1, Step 1: updated the screenshot (portal search for **Virtual machines**).
+- Lab 03, Task 1, Step 2: updated the screenshot (**+ Create** > **Azure virtual machine**).
+- Lab 03, Task 1, Step 3: updated three screenshots (**Security type**, **Configure VM generation** set to Generation 1, and VM **Size**).
+- Lab 03, Task 1, Step 4: updated the screenshot (**Disks** tab, **Next : Networking**).
+- Lab 04, Task 1, Step 4: updated the screenshot (**Create Recovery Services vault** Basics tab).
+- Lab 04, Task 2, Step 3: updated the screenshot (VM **Backup** blade, **Enable backup**).
+- Lab 05, Task 2, Step 3: updated the screenshot (VM **Overview**).
+- Lab 06, Task 1, Step 3: updated the screenshot (**Add inbound security rule**).
+
+### Testing Notes
+
+- **Testing Date**: 2026-11-30
+
+### Testing Scope
+
+Performed end-to-end validation of the Getting Started page, Labs 01–07 and the Conclusion on the updated guide loaded from the **ms-innovation** branch, confirming that all pages and the updated screenshots render correctly, that the six re-registered validation steps in Labs 01–06 return success with their new task-based labels, and that the Lab 01 search term, the Lab 03 **Standard_D4s_v5** size note and the Lab 06 `http://` note work as described.
+
+---
+</details>
+
+<details>
   <summary>2026-10-16</summary>
 
 ## Release Date: 2026-10-16
