@@ -27,7 +27,7 @@ Updated the lab guide to align with VS Code 1.148.0 Stable, reflecting the lates
 
 ### Infrastructure Changes
 
-- Pinned the VS Code installation to version **1.148.0** to ensure consistent deployment across lab environments.
+- Updated the Foundry resource name and model name, and pinned the VS Code installation to version **1.148.0** to ensure consistent deployment across lab environments.
 
 ### Content Changes
 
