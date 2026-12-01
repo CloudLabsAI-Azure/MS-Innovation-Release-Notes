@@ -67,7 +67,6 @@ This Page contains detailed notes about the latest updates and modifications mad
 - Updated Azure portal screenshots in Hands-on Lab 1 (Parts A, B, and C) against the new Azure Catalyst UI.
 - Updated SSMS 22 screenshots in Hands-on Lab 2 – Task 2.
 - Step numbering, inject keys, and code block rendering across all lab guides.
-- Updated architecture diagram, presentation slides, and speaker notes.
 
 ---
 </details>
