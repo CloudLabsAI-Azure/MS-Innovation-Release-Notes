@@ -16,6 +16,41 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+<summary>2026-12-02</summary>
+ 
+## Release Date: 2026-12-02
+ 
+### Summary of Changes
+
+Updated lab content and screenshots to reflect the latest Microsoft Foundry and VS Code UI changes, added notes for common lab VM behavior, and corrected grammar across the lab guide.
+ 
+### Infrastructure Changes
+
+NA
+
+### Content Changes
+
+- Exercise 1, Task 1, Step 5 – Added a step to trust the workspace folder in VS Code.
+- Exercises 1, 2, 3 and 4 – Updated the Microsoft Foundry instructions to reflect the latest Foundry UI.
+- Exercise 3, Task 3 – Added notes to guide users when the lab VM behaves differently during sign-in and deployment.
+- All exercises – Corrected grammar and punctuation.
+
+### Screenshot Updates
+
+- Getting Started – Updated screenshots to reflect the latest Azure portal UI.
+- Exercise 1, Task 1 – Added screenshots for trusting the workspace folder and signing in from VS Code.
+- Exercises 1, 2, 3 and 4 – Updated the Microsoft Foundry screenshots to reflect the latest Foundry UI.
+- Exercise 4, Task 2, Step 1 – Updated the screenshot for selecting the Local delegate session.
+
+### Testing Notes
+- **Testing Date**: 2026-12-02
+### Testing Scope
+
+Performed end-to-end lab testing and validated the lab exercises and instructions for clarity and functionality.
+
+</details>
+
+<details>
 <summary>2026-11-24</summary>
  
 ## Release Date: 2026-11-24
