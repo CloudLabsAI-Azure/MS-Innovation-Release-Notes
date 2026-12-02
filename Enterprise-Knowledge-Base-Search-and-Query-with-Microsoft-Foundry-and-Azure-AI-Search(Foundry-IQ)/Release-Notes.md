@@ -34,8 +34,6 @@ N/A
 
 - **All pages:** Renamed "Azure AI Search (Foundry IQ)" to "Foundry IQ (Azure AI Search)", "Azure AI Document Intelligence" to "Azure Document Intelligence in Foundry Tools", and "Azure AI Translator" to "Azure Translator in Foundry Tools" (including the lab title, overview, architecture section, Exercise 1 task headings, and summary).
 
-- **All pages:** Corrected grammar, punctuation, and wording (for example: Application Insights, drop-down list, sign-in, 2–3/10–20 minutes, and serial commas).
-
 - **Exercise 1 – Task 2.1:** Updated the search result to select **Foundry IQ (Azure AI Search)** and the blade name to **Use with Foundry | Foundry IQ**.
 
 - **Exercise 2 – Task 1, Step 2:** Removed the outdated "click **Create**, then select **Web App**" text so the step matches the current Marketplace flow.
