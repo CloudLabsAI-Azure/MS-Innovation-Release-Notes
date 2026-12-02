@@ -16,7 +16,55 @@ This Page contains detailed notes about the latest updates and modifications mad
 `Email Support: cloudlabs-support@spektrasystems.com`
 
 # Release Notes
+<details>
+  <summary>2026-12-02</summary>
 
+## Release Date: 2026-12-02
+
+### Summary of Changes
+
+Updated the **Build A Fabric Real-Time Intelligence Solution in a Day** lab guide to align with the latest Microsoft Fabric experience. This update replaces the old pencil-icon editing steps with the new node-based configuration pane, clarifies the Eventstream, Eventhouse and Real-Time Dashboard instructions, corrects step numbering, and refreshes screenshots for a smoother learner experience.
+
+### Infrastructure Changes
+
+- NA
+
+### Content Changes
+
+- **Getting Started:** Improved the formatting of the **Cancel** pop-up note.
+- **Exercise 1:** Simplified workspace creation by combining the **Workspaces** and **+ New workspace** steps, and by expanding **Advanced** as part of entering the workspace name.
+- **Exercise 2:**
+  - Updated the Eventstream steps to select a node and configure it in the right-hand pane, instead of using the pencil icon (DerivedStream, Eventhouse and Filter).
+  - Clarified the **+ → Add destination → Configure** flow for each destination.
+  - Added numbered callouts to the Filter configuration table.
+  - Corrected the step numbering.
+- **Exercise 3:** Updated the **Query with code** step to use the **Query** drop-down in the toolbar.
+- **Exercise 4:**
+  - Added the **Live refresh is on → Save changes** step for dashboard auto-refresh.
+  - Combined the Email action and workspace selection steps.
+  - Corrected wording in the Activator rule (**Is greater than**, **Occurrence**).
+
+### Screenshot Updates
+
+- Refreshed screenshots across Getting Started and Exercises 1–4 to reflect the latest Fabric interface.
+- Added new screenshots for the Eventhouse configuration and the **Live refresh is on** dialog.
+- Removed an outdated screenshot from Exercise 2.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-02
+
+### Testing Scope
+
+- Performed end-to-end validation of the lab to ensure all exercises execute successfully.
+- Reviewed all updated steps against the current Microsoft Fabric experience.
+- Confirmed that the node-based configuration steps in Exercise 2 match the portal.
+- Verified that the callout numbers match the screenshots, and that the step numbering is continuous.
+- Checked that the screenshots, instructions and expected outputs are consistent throughout the lab.
+
+---
+
+</details>
 <details>
   <summary>2026-11-10</summary>
 
