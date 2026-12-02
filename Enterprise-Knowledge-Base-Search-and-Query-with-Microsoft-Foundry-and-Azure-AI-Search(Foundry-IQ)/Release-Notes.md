@@ -16,6 +16,51 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-02</summary>
+
+## Release Date: 2026-12-02
+
+### Summary of Changes
+
+- Updated service names across the guide to the latest Microsoft naming: **Foundry IQ (Azure AI Search)**, **Azure Document Intelligence in Foundry Tools**, and **Azure Translator in Foundry Tools**.
+
+- Refined instructions for clarity, corrected grammar and punctuation, and refreshed UI screenshots and the architecture diagram to match the latest Azure portal and Microsoft Foundry interfaces.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- **All pages:** Renamed "Azure AI Search (Foundry IQ)" to "Foundry IQ (Azure AI Search)", "Azure AI Document Intelligence" to "Azure Document Intelligence in Foundry Tools", and "Azure AI Translator" to "Azure Translator in Foundry Tools" (including the lab title, overview, architecture section, Exercise 1 task headings, and summary).
+
+- **Exercise 1 – Task 2.1:** Updated the search result to select **Foundry IQ (Azure AI Search)** and the blade name to **Use with Foundry | Foundry IQ**.
+
+- **Exercise 2 – Task 1, Step 2:** Removed the outdated "click **Create**, then select **Web App**" text so the step matches the current Marketplace flow.
+
+### Screenshot Updates
+
+- **Getting Started page:** Updated the architecture diagram with the new resource names.
+- **Exercise 1 – Task 1.2 (Steps 4, 5, 8):** Refreshed the Microsoft Foundry portal screenshots for the **Models** page and the **gpt-5.4** and **text-embedding-ada-002** deployments.
+- **Exercise 1 – Task 2.1 (Steps 1, 2, 4) and Task 2.2 (Step 1):** Refreshed the Azure portal screenshots for creating the **Foundry IQ (Azure AI Search)** and **Document Intelligence** resources.
+- **Exercise 2 – Task 1 (Step 2) and Task 3 (Step 1):** Refreshed the Azure portal screenshots for the **Web App** Marketplace search and the Web App **Overview** page.
+
+### Testing Notes
+
+- **Testing Date**: 2026-12-02
+
+  Testing activities were carried out on the same date to validate the latest content, screenshots, and feature behavior.
+
+### Testing Scope
+
+- Performed complete end-to-end lab testing with the new content. Verified all instructions, interactions, and user flows with the latest UI.
+- Updated the lab guide content and screenshots where necessary to ensure full compatibility with current platform behavior.
+
+---
+
+</details>
+
+<details>
   <summary>2026-11-12</summary>
 
 ## Release Date: 2026-11-12
