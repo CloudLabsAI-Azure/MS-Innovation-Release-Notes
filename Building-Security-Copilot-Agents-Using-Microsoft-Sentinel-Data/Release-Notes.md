@@ -16,6 +16,51 @@ This Page contains detailed notes about the latest updates and modifications mad
 
 # Release Notes
 <details>
+
+<summary>2026-12-03</summary>
+
+**Release Date:** 2026-12-03
+
+## Summary of Changes
+
+Updated the **Building Security Copilot Agents Using Microsoft Sentinel Data** lab guide to align with the latest Microsoft Security Copilot, Microsoft Defender, Microsoft Sentinel, and Visual Studio Code user interfaces. This release improves learner experience by updating instructions, standardizing callouts, and refreshing screenshots to match the current UI and workflow.
+
+## Infrastructure Changes
+
+N/A
+
+## Content Changes
+
+- Updated Lab 03 instructions to align with the latest Microsoft Security Copilot, Microsoft Defender, Microsoft Sentinel, and Visual Studio Code experiences.
+- Added numbered callouts to improve alignment between instructions and screenshots.
+- Updated agent creation, publishing, configuration, and execution steps to match the current workflow.
+- Enhanced Sentinel MCP server setup instructions, including authentication and configuration guidance.
+- Added learner notes for GitHub sign-in, Visual Studio Code setup, and authentication prompts.
+- Updated workspace selection, capacity configuration, and expected results to reflect the current experience.
+- Improved step numbering, formatting consistency, and overall instructional clarity throughout the lab.
+- Updated the Getting Started guide with revised callouts and environment management instructions.
+
+## Screenshot Updates
+
+- Refreshed screenshots throughout the lab guide to align with the latest Microsoft Security Copilot, Microsoft Defender, Microsoft Sentinel, and Visual Studio Code UI.
+- Added new screenshots where required to support updated workflows and learner guidance.
+- Ensured all screenshots accurately match the latest instructions and documented experience.
+
+## Testing Notes
+
+**Testing Date:** 2026-12-03
+
+### Testing Scope
+
+- Completed end-to-end testing and validation of the lab after implementing all documentation updates.
+- Verified all exercises, tasks, and instructions follow the correct sequence.
+- Confirmed updated screenshots accurately reflect the current user experience.
+- Validated agent creation, publishing, MCP server configuration, and execution workflows.
+- Tested all links and reviewed the documentation for formatting and rendering consistency.
+- Confirmed all updates provide a clear and accurate learner experience.
+
+</details>
+<details>
   <summary>2026-11-05</summary>
 
 ## Release Date: 2026-11-05
