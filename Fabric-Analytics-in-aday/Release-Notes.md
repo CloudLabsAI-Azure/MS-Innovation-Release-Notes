@@ -18,6 +18,62 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-04</summary>
+
+## Release Date: 2026-12-04
+
+### Summary of Changes
+Updated the lab guides to match the current Microsoft Fabric and Power BI experience. This release refreshes screenshots across all labs, removes outdated "Preview" labels, adds missing "Return to workloads" steps, and corrects the Power Query merge navigation path.
+
+### Infrastructure Changes
+
+NA
+
+### Content Changes
+- Lab 2, Task 4, Step 3 : Removed "(Preview)" from **dbt job** and fixed formatting for **Variable library**
+- Lab 2, Task 6, Step 2 : Removed "(Preview)" from **App**
+- Lab 2, Task 8, Step 2 : Added a sub-step to click **Return to workloads**, with a screenshot
+- Lab 3, Task 2, Step 6 : Updated the Merge queries path (the **Combine** menu step was removed) to match the new UI
+- Lab 3, Task 2, Step 7 : Fixed bold formatting for **Left table for merge**
+
+### Screenshot Updates
+- Lab 1, Task 1, Step 6 : Screenshot added as per new UI updates
+- Lab 1, Task 2, Step 6 : Screenshot updated as per new UI updates
+- Lab 1, Task 3, Step 10 : Screenshot updated as per new UI updates
+- Lab 2, Task 1, Step 9 : Screenshot updated as per new UI updates
+- Lab 2, Task 2, Step 3 : Screenshot updated as per new UI updates
+- Lab 2, Task 2, Step 6 : Screenshot updated as per new UI updates
+- Lab 2, Task 3, Step 4 : Screenshots updated as per new UI updates
+- Lab 2, Task 4, Step 3 : Screenshot updated as per new UI updates
+- Lab 2, Task 6, Step 2 : Screenshot updated as per new UI updates
+- Lab 3, Task 1, Step 1 : Screenshots updated as per new UI updates
+- Lab 3, Task 2, Step 1 : Screenshot updated as per new UI updates
+- Lab 3, Task 2, Step 2 : Screenshot updated as per new UI updates
+- Lab 4, Task 1, Step 3 : Screenshots updated and added as per new UI updates
+- Lab 4, Task 1, Step 5 : Screenshot added as per new UI updates
+- Lab 4, Task 2, Step 4 : Screenshot updated as per new UI updates
+- Lab 4, Task 5, Step 3 : Screenshots updated and added as per new UI updates
+- Lab 4, Task 9, Step 6 : Screenshot updated as per new UI updates
+- Lab 4, Task 10, Step 11 : Screenshot updated as per new UI updates
+- Lab 5, Task 1, Step 2 : Screenshot updated as per new UI updates
+- Lab 5, Task 1, Step 3 : Screenshot updated as per new UI updates
+- Lab 5, Task 2, Step 3 : Screenshot updated as per new UI updates
+- Lab 5, Task 4, Step 3 : Screenshot updated as per new UI updates
+- Lab 6, Task 1, Step 3 : Screenshot updated as per new UI updates
+- Lab 6, Task 2, Step 10 : Screenshot updated as per new UI updates
+- Lab 7, Task 1, Step 2 : Screenshot updated as per new UI updates
+- Lab 7, Task 1, Step 3 : Screenshot updated as per new UI updates
+
+### Testing Notes
+
+- Testing Date: 2026-12-04
+
+### Testing Scope
+- Verify all refreshed screenshots match the current Fabric and Power BI interfaces.
+
+</details>
+
+<details>
   <summary>2026-11-10</summary>
 
 ## Release Date: 2026-11-10
@@ -53,7 +109,6 @@ Lab 7, Task 1, Step 2 : Screenshot updated as per new UI updates
 - Validate Dataverse, ADLS, and Snowflake connection instructions and credential guidance.
 
 </details>
-
 
 <details>
   <summary>2026-10-01</summary>
