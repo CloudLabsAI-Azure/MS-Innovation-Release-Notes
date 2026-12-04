@@ -17,6 +17,40 @@ This repository contains detailed notes about the latest updates and modificatio
 
 ## Release Notes
 <details>
+  <summary>2026-12-04</summary>
+
+## Release Date: 2026-12-04
+
+### Summary of Changes
+
+Enhanced the Getting Started section and hands-on lab guide by refining selected content pointers for better clarity. Also updated the lab architecture diagram to reflect the latest changes.
+
+### Infrastructure Changes
+
+- Updated the VM SKU from D2s v3 to D2s v5.
+
+### Content Changes
+
+- Enhanced selected content pointers in the Getting Started section.
+- Refined a few content pointers in the hands-on lab guide to improve clarity.
+
+### Screenshot Updates
+
+- Updated the lab architecture diagram to reflect the latest changes.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-04
+- Testing activities were carried out on the same date to validate the latest content, screenshots, and feature behavior.
+
+### Testing Scope
+
+- Performed complete end-to-end lab testing with the new content. Verified all instructions, interactions, and user flows with the latest UI. 
+- Updated the lab guide content and screenshots where necessary to ensure full compatibility with current platform behavior.
+
+</details>
+
+<details>
   <summary>2026-10-01</summary>
 
 ## Release Date: 2026-10-01
