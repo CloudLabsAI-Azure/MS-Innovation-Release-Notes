@@ -14,6 +14,40 @@ This Page contains detailed notes about the latest updates and modifications mad
 `For any further details or inquiries, feel free to reach out to the CloudLabs support team. Email Support: cloudlabs-support@spektrasystems.com`
 
 # Release Notes
+
+<details>
+<summary>2026-12-04</summary>
+
+## Release Date: 2026-12-04
+
+### Summary of Changes
+
+- Checked that the lab content renders correctly.
+- Updated the lab guide so it's clearer and easier to follow.
+
+### Infrastructure Changes
+
+- N/A
+
+### Content Changes
+
+- Corrected a property mapping in the email configuration step so it matches the screenshot.
+
+### Screenshot Update
+
+- Refreshed and added screenshots across Prerequisites and Exercises 1–5 to reflect the current Copilot Studio experience.
+
+### Testing Notes
+
+- Testing Date: 2026-12-04
+
+### Testing Scope
+
+- Validated all lab instructions and learner workflows end-to-end.
+- Verified file paths, callouts, step sequencing, and screenshot alignment.
+
+---------------
+</details>
 <details>
 <summary>2026-11-19</summary>
 
