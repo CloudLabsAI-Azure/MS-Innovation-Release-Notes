@@ -16,6 +16,52 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 In this section, we will track and list each change introduced in the latest release:
+<details>
+
+<summary>2026-12-07</summary>
+
+## Release Date: 2026-12-07
+
+### Summary of Changes
+
+Updated the **Microsoft 365 Copilot and Copilot Studio for Human Resources** lab guides to align with the latest Microsoft 365 Copilot, Copilot Studio, and SharePoint experience. The update includes refreshed UI terminology, improved instructional clarity, simplified workflows, additional learner validation guidance, and updated screenshots to ensure consistency with the current product experience.
+
+### Infrastructure Changes
+
+* NA
+
+### Content Changes
+
+* Updated the Pre-Requisites instructions by clarifying navigation to the **Documents → Contoso Policies** folder and the **Home → + New → List** workflow.
+* Improved note formatting, image formatting, and numbered callouts throughout the Pre-Requisites section.
+* Updated Lab 01 UI references by replacing **New Chat** with **New** and **Other ways to build** with **Explore what else is possible with agents**.
+* Added guidance for the **Your agent flow published successfully!** confirmation message and improved validation steps within Lab 01.
+* Updated Lab 02 instructions to reflect the current Microsoft Copilot presentation creation experience by replacing **Create with Copilot** with **Create blank presentation**.
+* Updated Lab 03 UI references to align with the current Copilot Studio experience and added guidance for the **Change owner** and **Your agent flow published successfully!** notifications.
+* Removed redundant **Connect to continue → Allow** steps from Lab 03 and simplified the agent testing and SharePoint configuration workflow.
+* Performed minor formatting, whitespace, and consistency improvements in Lab 04.
+* Updated the **Last Updated/Tested Date** on the Getting Started page.
+
+### Screenshot Updates
+
+* Added **6 new screenshots** to support newly introduced validation and confirmation steps.
+* Refreshed and optimized approximately **56 existing screenshots** across the Pre-Requisites and Labs 01–04 to align with the latest Microsoft 365 Copilot, Copilot Studio, and SharePoint user interface.
+
+### Testing Notes
+
+* **Testing Date**: 2026-12-07
+
+### Testing Scope
+
+* Performed end-to-end validation and testing of the Pre-Requisites and Labs 01–04 after the updates.
+* Verified updated instructions, workflows, notes, and callouts against the current Microsoft 365 Copilot, Copilot Studio, and SharePoint experience.
+* Validated the newly added **Change owner** and **Your agent flow published successfully!** confirmation guidance.
+* Verified screenshot updates, formatting consistency, and overall learner experience across the lab guide.
+* Confirmed successful completion of all updated lab exercises using the revised instructions.
+
+---
+
+</details>
 
 <details>
   <summary>2026-10-03</summary>
