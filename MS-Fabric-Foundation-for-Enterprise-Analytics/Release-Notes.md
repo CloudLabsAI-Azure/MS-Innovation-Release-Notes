@@ -16,6 +16,46 @@ This Page contains detailed notes about the latest updates and modifications mad
 `Email Support: cloudlabs-support@spektrasystems.com`
 
 # Release Notes
+
+<details>
+  <summary>2026-12-07</summary>
+
+## Release Date: 2026-12-07
+
+### Summary of Changes
+
+- Updated selected steps across multiple exercises to align with the latest Microsoft Fabric portal UI. Refreshed the corresponding screenshots and architecture diagram to reflect the latest changes.
+
+### Infrastructure Changes
+
+- N/A
+
+### Content Changes
+
+- Exercise 01: Updated selected steps to reflect the latest Microsoft Fabric portal changes.
+- Exercise 03: Revised relevant instructions to align with the current portal UI.
+- Exercise 04: Updated selected steps to match the latest portal experience.
+- Exercise 05: Refined instructions to reflect the latest UI changes.
+
+### Screenshot Updates
+
+- Updated the architecture diagram to reflect the latest changes.
+- Refreshed screenshots for Exercises 01, 03, 04, 05, and 06 to align with the latest Microsoft Fabric portal UI.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-07
+  
+  Testing activities were carried out on the same date to validate the latest content, screenshots, and feature behavior.
+
+### Testing Scope
+
+- Performed complete end-to-end lab testing with the new content. Verified all instructions, interactions, and user flows with the latest UI. 
+- Updated the lab guide content and screenshots where necessary to ensure full compatibility with current platform behavior.
+
+---
+</details>
+
 <details>
   <summary>2026-11-03</summary>
 
