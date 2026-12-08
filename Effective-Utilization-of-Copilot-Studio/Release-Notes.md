@@ -18,6 +18,71 @@ This repository contains detailed notes about the latest updates and modificatio
 # Release Notes
 
 <details>
+  <summary>2026-12-07</summary>
+
+## Release Date: 2026-12-07
+
+### Summary of Changes
+Tested Lab end to end in the current Copilot Studio portal. Updated steps, notes and screenshots where the UI or behavior had changed. The main change is that new agents now have **Web Search** enabled by default, so Lab 04 now tells learners to turn it off.
+
+
+### Infrastructure Changes
+
+VM size changed from Standard_B2s to Standard_D2s_V5 
+
+## Content Changes
+- **Lab 02:**
+  - Fixed the step numbering in Task 1. The step now says to select the **Greeting** topic.
+  - Updated the overflow tab notes to include **+5**.
+  - Added a note on sending messages, slow first replies and **Send failed**.
+  - Noted that Teams opens in the browser.
+  - Added **Average DAU** to the Monitor step.
+- **Lab 03:**
+  - Added notes on the variable chip and the **New test session** icon.
+  - Added a note on the new **Add a tool** and **Add an agent** menu items.
+  - Added a note that the condition may show **Select a variable** until you save.
+  - Added a note about the extra AI-generated line after replies.
+  - Added the **Insert new condition** workaround for when only the **Finance** condition is created.
+  - Updated the **City** entity step, because Identify now defaults to **Multiple choice options**.
+  - Explained that the Tokyo and Paris prompts must be entered inside the Vacation topic.
+- **Lab 04:**
+  - Task 1, Step 10 now tells learners to turn **Web Search** off, because it is enabled by default.
+  - Added checks that **Settings > Generative AI** is still **No – Use classic orchestration** before testing (steps 11 and 19).
+  - Added notes on the icon-only left navigation pane, temporary errors when adding the website, and **Send failed > Retry**.
+  - Task 2: noted that the file is in **C:\AllFiles** on the lab VM.
+  - Task 2: added notes that indexing takes about 5 minutes and what to do if the upload dialog keeps spinning.
+  - Task 2: explained that answers may also cite web sources while Web Search is on.
+- **Lab 05:**
+  - Updated the tool inputs step (Location and Units).
+  - Added notes on **Identify**, the **BindingMissingRequiredInput** message and the test pane.
+  - Explained that the agent may add an AI-written summary after the raw forecast data.
+  - Task 2: noted the new tile layout of the tool search and the **Details / Inputs / Completion** sections.
+  - Task 2: corrected the outputs count to **39** and noted that saving can take about a minute.
+  - Task 2: added a note on the **Imperial / Metric** quick-reply buttons.
+
+### Screenshot Updates
+- Lab 02, Task 4, Step 9: updated the screenshot (demo website).
+- Lab 03, Task 1, Step 6: updated the screenshot (message with the **Country** variable).
+- Lab 03, Task 1, Step 8: updated the screenshot (test chat showing the variable value).
+- Lab 03, Task 2, Step 32: updated the screenshot (test chat with the Sales/Finance answer).
+- Lab 04, Task 1, Step 6: updated the screenshot (**Add knowledge** on the Overview page).
+- Lab 04, Task 1, Step 11: updated the screenshot (website answer in the test chat).
+- Lab 04, Task 1, Step 19 and Task 2, Step 10: updated the screenshot (**Start new test session**).
+- Lab 04, Task 2, Step 8: updated the screenshot (document status **Ready**).
+- Lab 04, Task 2, Step 10: updated the screenshot (answer from the uploaded document).
+- Lab 05, Task 2, Step 6: updated the screenshot (tool search, **Get forecast for today**).
+
+
+### Testing Notes
+- **Testing Date**: 2026-12-07
+
+### Testing Scope
+Performed end-to-end validation of Labs 02–05 in the current Copilot Studio portal, including publishing to Teams and the demo website. Each step was checked against the guide.
+
+---
+</details>
+
+<details>
   <summary>2026-11-25</summary>
 
 ## Release Date: 2026-11-25
