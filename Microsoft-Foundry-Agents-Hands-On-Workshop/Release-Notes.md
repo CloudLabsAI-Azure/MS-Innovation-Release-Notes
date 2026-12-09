@@ -16,6 +16,37 @@ This **page contains** detailed notes about the latest updates and modifications
 # Release Notes
 
 <details>
+<summary>2026-12-09</summary>
+
+### Release Date: 2026-12-09
+
+### Summary of Changes
+Updated the lab guides for the Microsoft Foundry Agents Hands-On Workshop to align with the latest Azure portal and Microsoft Foundry UI. Improved navigation instructions, simplified role assignments, corrected step numbering and formatting, and optimized screenshots to enhance the overall learner experience.
+
+### Infrastructure Changes
+- N/A
+
+### Content Changes
+- Updated the Getting Started sign-in instructions to reflect the current Azure sign-in experience, including Temporary Access Pass authentication.
+- Clarified Microsoft Foundry navigation steps in Labs 01 and 03 to align with the latest portal UI.
+- Simplified role assignments in Lab 01 by removing unnecessary roles and updating the role assignment instructions.
+- Updated the Jupyter kernel restart note in Lab 01 to provide clearer guidance.
+- Corrected step numbering, removed unnecessary note blocks, and improved formatting across the updated lab guides.
+- Removed outdated pop-up instructions to ensure the content matches the current Microsoft Foundry experience.
+
+### Screenshot Updates
+- Updated screenshot references and numbered callouts to align with the current sign-in and portal navigation steps.
+- Optimized screenshots to reduce file size and improve loading performance.
+- Corrected screenshot indentation and spacing for consistent rendering.
+
+### Testing Scope
+**Testing Date:** 2026-12-09
+- Verified that the updated instructions match the current Azure portal and Microsoft Foundry UI.
+- Validated step sequencing, numbering, and formatting across the updated lab guides.
+- Reviewed the content and screenshots for consistency and rendering issues.
+
+</details>
+<details>
 <summary>2026-12-01</summary>
 
 ### Release Date: 2026-12-01
