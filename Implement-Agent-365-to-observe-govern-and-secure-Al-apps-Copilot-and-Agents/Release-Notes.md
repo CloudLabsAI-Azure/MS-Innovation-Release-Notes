@@ -16,6 +16,46 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-09</summary>
+
+## Release Date: 2026-12-09
+
+## Summary of Changes
+
+- Tested the lab end to end in a live tenant and updated Getting Started and Labs 00 to 07 to match the current Microsoft 365, Entra, Purview, Defender and Copilot portals.
+
+## Infrastructure Changes
+
+NA
+
+## Content Changes
+
+- Updated steps in Getting Started and Labs 00 to 07 to use the current button, page and menu names.
+- Added notes for first-run dialogs, collapsed navigation menus, and default filters that learners may see in their tenant.
+- Lab 04: Added a note for the Purview welcome dialog on first sign-in.
+- Lab 05: Updated the Save as step in Advanced hunting and documented the new Cases page for Defender incidents.
+- Lab 06: Updated the DSPM custom assessment steps (item-level scan, HR and Operations scope, Save and run).
+- Lab 07: Added a note on finding **Deployed agent** under **Agent admin activities** in Audit search.
+
+## Screenshot Updates
+
+- Refreshed screenshots across Getting Started and Labs 00 to 07 where the UI has changed.
+- Re-annotated updated screenshots with tight red boxes and numbered corner badges, and blurred tenant-specific details.
+
+## Testing Notes
+
+- **Testing Date**: 2026-12-09
+
+## Testing Scope
+
+- Validated all exercises in Getting Started and Labs 00 to 07, including the two pages that were pending in the previous release.
+- Confirmed the steps run in the correct sequence and the screenshots match the current UI.
+- DLP alerts, incidents and audit results can be empty in a fresh tenant, because results can take up to 24 hours to appear. The existing lab notes cover this.
+
+---
+</details>
+
+<details>
   <summary>2026-10-15</summary>
 
 ## Release Date: 2026-10-15
@@ -53,10 +93,8 @@ This Page contains detailed notes about the latest updates and modifications mad
 ---
 </details>
 
-
 <details>
   <summary>2026-09-07</summary>
-
 
 ## Release Date: 2026-09-07
 
