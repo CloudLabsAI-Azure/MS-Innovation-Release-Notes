@@ -16,7 +16,39 @@ This Page contains detailed notes about the latest updates and modifications mad
  `Email Support: cloudlabs-support@spektrasystems.com`
 
 ## Release Notes
+<details>
+<summary>2026-12-10</summary>
 
+Release Date: 2026-12-10
+
+### Summary of Changes
+Updated the Microsoft Copilot and Microsoft Fabric lab guides to align with the latest user interface changes. Improved instructions, added troubleshooting notes based on learner feedback, and refreshed screenshots to ensure a clear and consistent learning experience.
+
+### Infrastructure Changes
+- NA
+
+### Content Changes
+  -  **Lab 04:** Updated **Copilot** to **Power BI Copilot** in Task 1 to reflect the current navigation and added **(Read-Only)** to the admin setting note for better clarity.
+
+ - **Lab 05:** Added a copyable SQL query in Task 6, and updated the **+ → Data agents** instructions in Task 8 with an alternative prompt for cases where the option is grayed out.
+
+### Screenshot Updates
+- **Lab 04:** Updated 6 screenshots to reflect the latest Power BI Copilot interface.
+- **Lab 05:** Updated 5 screenshots to align with the current Microsoft Fabric interface.
+- Ensured screenshots are consistent with the updated lab instructions and navigation steps.
+
+### Testing Notes
+- **Testing Date:** 2026-12-10
+
+### Testing Scope
+- Reviewed the updated instructions and screenshots to ensure alignment with the current Microsoft Power BI Copilot and Microsoft Fabric interfaces.
+- Verified that the instructional steps follow the correct sequence.
+- Validated the updated navigation labels and troubleshooting guidance.
+- Confirmed that the SQL code block is properly formatted and copyable.
+
+---
+
+</details>
 <details>
   <summary>2026-11-26</summary>
 
