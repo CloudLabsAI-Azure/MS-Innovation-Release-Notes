@@ -17,6 +17,53 @@ This Page contains detailed notes about the latest updates and modifications mad
 
 # Release Notes
 <details>
+<summary>2026-12-11</summary>
+
+## Release Date: 2026-12-11
+
+### Summary of Changes
+
+Updated the **Build A Fabric Real-Time Intelligence Solution in a Day** lab guide to align with the latest Microsoft Fabric experience. This update replaces outdated **Data Activator** references with **Activator**, corrects item names and UI labels, improves instructions across Getting Started and Exercises 1–4, and refreshes screenshots to provide a clearer and more consistent learner experience.
+
+### Infrastructure Changes
+- NA
+
+### Content Changes
+- **Getting Started:** Updated **Data Activator** references to **Activator**, simplified the Architecture description, added diagram alt text, and improved formatting.
+- **Exercise 1:** Clarified the workspace naming note to explain how the Deployment ID ensures uniqueness and corrected minor formatting issues.
+- **Exercise 2:**
+  - Corrected the Eventstream name to **WebEventsStream_ES**.
+  - Improved Task 3 and Task 4 instructions and clarified the GIF note.
+- **Exercise 3:**
+  - Clarified the Lakehouse schema note and query editor instructions.
+  - Removed the outdated `createAll.kql` reference.
+- **Exercise 4:**
+  - Renamed Task 3 to **Create an Activator rule** and updated related references.
+  - Changed the notification action from Teams message to e-mail.
+  - Updated the Activator condition to **Is greater than**.
+  - Corrected dashboard tile names to **Clicks by Hour**, **Impressions by Hour**, and **Impressions by Location**.
+  - Updated the logo snippet formatting and clarified that the logo is provided as a sample.
+
+### Screenshot Updates
+- Renamed 5 screenshots and moved them to the `media/new/` folder for consistent organization.
+- Refreshed and optimized approximately 20 existing screenshots and GIFs to reflect the latest Microsoft Fabric interface.
+- Updated screenshot references across Exercises 3–4 and the guided labs to ensure consistency with the instructions.
+
+### Testing Notes
+- **Testing Date:** 2026-12-11
+
+### Testing Scope
+- Performed end-to-end testing and validation of the lab to ensure all exercises execute successfully.
+- Verified that the updated instructions and UI labels match the current Microsoft Fabric experience.
+- Confirmed that **Activator** references, e-mail notifications, and rule conditions are consistent throughout the lab.
+- Validated the corrected Eventstream, file, and table names against the lab instructions.
+- Checked that the updated screenshots, GIFs, and guided lab references display correctly.
+- Verified that the step sequence, formatting, and expected outputs are consistent across all exercises.
+
+---
+
+</details>
+<details>
   <summary>2026-12-02</summary>
 
 ## Release Date: 2026-12-02
