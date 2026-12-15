@@ -16,6 +16,40 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-04</summary>
+
+## Release Date: 2026-12-04
+
+### Summary of Changes
+
+Updated the lab guide to match the current GitHub Copilot Chat UI in VS Code and the GitHub Agents page. Mode-switching steps now use the agent picker, permission levels reflect the current options (**Default permissions**, **Allow all**, **Autopilot (Preview)**), and terminal steps follow the current menu path. Step wording was clarified across all exercises and outdated screenshots were replaced with new captures.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Updated mode-switching steps (Ask, Agent, Plan, custom agents) to use the agent picker.
+- Updated permission levels to match the current UI and refreshed the related notes.
+- Updated the terminal steps to the current menu path.
+- Updated the GitHub Agents page steps and terminology (for example, **Active Tasks** is now **Sessions**).
+- Rewrote the MCP introduction to explain MCP as an open standard.
+- Fixed minor typos and clarified step wording across all exercises.
+
+### Screenshot Updates
+
+Replaced outdated screenshots across Labs 1–7 with 53 new captures reflecting the current VS Code and GitHub Agents UI. All images are referenced in the lab guides and resolve correctly.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-04
+- **Testing Scope:** Verified that the instructions match the current UI, that steps are in order, that callouts match the new screenshots, and that all image paths resolve.
+
+---
+</details>
+
+<details>
   <summary>2026-11-26</summary>
 
 ## Release Date: 2026-11-26
