@@ -15,7 +15,41 @@ This Page contains detailed notes about the latest updates and modifications mad
 Email Support: cloudlabs-support@spektrasystems.com`
 
 # Release Notes
+<details>
+<summary>2026-12-15</summary>
 
+## Release Date: 2026-12-15
+
+### Summary of Changes
+
+Updated the lab guides with the latest screenshots and VS Code UI changes. Refreshed the instructions and screenshots across all six exercises to reflect the current interface and ensure consistency throughout the lab.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- **Exercises 1–6:** Updated the lab instructions and screenshots to align with the latest VS Code and GitHub Copilot Chat UI.
+- **Exercises 1–6:** Standardized the instructions and screenshots across all exercises by using the same AI model to maintain consistency in the lab experience.
+- **Exercises 1–6:** Refined the instructions to ensure they accurately reflect the updated UI and corresponding screenshots.
+
+### Screenshot Updates
+
+- **Exercises 1–6:** Updated screenshots throughout the lab to reflect the latest VS Code and GitHub Copilot Chat UI.
+- **Exercises 1–6:** Ensured all screenshots align with the updated instructions and maintain consistency by using the same AI model across all exercises.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-15
+
+### Testing Scope
+
+- Reviewed the updated lab instructions and screenshots across all six exercises.
+- Verified that the instructions align with the latest VS Code and GitHub Copilot Chat UI.
+- Ensured consistency between the instructions and screenshots by using the same AI model throughout the lab.
+
+</details>
 <details>
 <summary>2026-11-23</summary>
 
