@@ -18,6 +18,104 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-17</summary>
+
+## Release Date: 2026-12-17
+
+### Summary of Changes
+Applied all 37 items from the team's Lab Guide Fixes feedback across Labs 1 to 7. The lab was then run end to end (Fabric portal and lab VM), and the outdated steps, labels and screenshots found during that test were also updated to match the current Microsoft Fabric and Power BI experience.
+
+### Infrastructure Changes
+
+NA
+
+### Content Changes
+
+**Feedback accommodated**
+- Lab 1 to Lab 7, References : Renamed the five blog link titles (Data Engineering, Data Science, Data Warehouse, Real-Time Intelligence, Activator)
+- Lab 1, Task 2, Step 4 : Corrected the outlier wording ("top right of the chart")
+- Lab 1, Task 3, Steps 8 and 21 : Updated the Temporary Access Pass label and sign-in wording
+- Lab 2, Task 2, Step 2 : Capitalized "Fabric"
+- Lab 2, Task 3 : Updated the Lakehouse schemas note
+- Lab 2, Task 4 and Task 8 : Renamed "Mirrored Google Big Query (preview)" to "Mirrored Google BigQuery", removed "(Preview)" from Mirrored SharePoint Online List, and removed the backup / DR wording from the mirroring descriptions
+- Lab 2, Task 4, Step 1 : Updated the workloads sentence (Databases, Fabric IQ)
+- Lab 2, Task 8 : Made "Return to workloads" its own step (step 3)
+- Lab 2 : Updated the Fabric URL note and fixed naming, list lettering and formatting
+- Lab 3, Task 2, Step 6 : Added the Combine step to the merge path
+- Lab 3 and Lab 6 : Merged the duplicate New SQL query steps and fixed the "at the to" typo
+- Lab 3 : Updated the folder name to Sales.Invoices_May
+- Lab 1, Lab 3, Lab 4 : Wording fixes (ADLS Gen2 storage, Ctrl + back arrow, File Explorer, "a Mac")
+- Lab 4, Task 2 : Fixed the broken image link (i12.png)
+- Lab 4, Task 4 and Task 8 : Updated titles to "Save, Run" and the run wording
+- Lab 4, Task 6 : The note now says to browse to the Snowflake_privatekey.pem file
+- Lab 4 and Lab 6 : Corrected the cross-reference to "Lab 2, Task 2"
+- Lab 4 : Updated the Passthrough identity wording and the closing sentence
+- Lab 5, Task 1, Step 16 : Set the schedule start date to today and the end date in the future
+- Lab 5, Task 4 : Added a note on the pipeline retry backoff
+- Lab 5, Task 9, Step 8 : Fixed the variable name to varIsSuccess
+- Lab 5, Task 10 : Added the step to select OK in the expression builder, and corrected the failure-path drag step
+- Lab 5 : Wording fixes (dataflows, ellipsis, pl_Refresh_People_SharePoint_Option2)
+- Lab 6, Task 1, Step 3 : Updated to lh_FAIAD and SQL analytics endpoint, and fixed the FAIAD_ inject
+- Lab 6, Task 2, Step 5 : Renamed Supplier_Name to SupplierName
+- Lab 6, Task 4 : Fixed the step numbering and the Task 2 heading level
+- Lab 7, Task 1, Step 6 : Updated the "Pick a semantic model" dialog name and the related answers
+- Lab 7, Task 7 and Task 8 : The Properties pane is now described as "on the right"
+- Lab 7, Task 8, Step 3 : Updated the sort step to Year MonthNameShort
+- Lab 7, Task 10 : Updated the OneLake catalog and Connect steps, and renumbered the steps
+- Lab 7, Task 11 : Added the DirectQuery note, replaced the challenge answers, named the switcher at the bottom of the left navigation, and renumbered the steps
+- Lab 7 : Wording fixes (Reports folder, card visual, SQL query menu)
+
+**Changes noticed during testing**
+- Lab 1, Task 1, Step 1 : Added a note for the "An important update is pending" (WebView2) prompt in Power BI Desktop
+- Lab 1, Task 1, Steps 4 to 6 : Updated the sign-in dialog names; the VM signs in through Windows, so a TAP is only entered if asked
+- Lab 1, Task 3, Step 18 : "Key Pair" changed to "KeyPair"
+- Lab 2, Task 2, Step 7 : "License mode" changed to "Workspace type"
+- Lab 2, Task 4, Step 1 : Added the scroll to My workloads (the page opens on Add more workloads)
+- Lab 2, Task 5 : Removed Anomaly detector and updated the Get started samples card
+- Lab 2, Task 8 : Removed "(Preview)" from six tiles that no longer show it
+- Lab 2, Task 9 : Added HorizonDB database (Preview) and renamed Cosmos DB to "Cosmos DB database"
+- Lab 3, Task 2, Step 1 : "Lakehouse" changed to "Analyze data with"
+- Lab 3, Task 2, Step 31 : Added a note to select dbo when the Schema field is empty
+- Lab 4, Task 4, Step 6 : Removed a stray ">" in the workspace name
+- Lab 4, Task 5, Step 3 : Corrected the section name to Get data
+- Lab 4, Task 10 : Swapped the Next and Connect button labels to match the dialogs, and added a Tables refresh note
+- Lab 5, Task 1 : Updated the schedule card (Active badge, 00:00)
+- Lab 5, Task 2, Step 2 : Added the search step for Pipeline
+- Lab 5, Task 3, Step 11 : Added "Select the Enable retries checkbox"
+- Lab 5, Task 13 : Updated the Schedules and Time of day names, and the Failure notifications note
+- Lab 6, Task 2 : The Results tab is now called "Table"
+- Lab 7, Task 1 : Updated the semantic model list and fixed the list numbering after step 12
+- Lab 7, Task 5 and Task 7 : Added a note that Year is not summarized (no Sum of Year)
+- Lab 7, Task 8 : Uses "Sort by" (the menu no longer has "Sort axis") and adds a Refresh visuals tip
+- Lab 7, Task 9 : Renumbered the steps 1 to 17 and renamed the field to ResellerCompany
+- Lab 7, Task 10, Steps 3 and 5 : The dialog may be titled Data hub, and the Connect to your data step is conditional
+- Lab 7, Task 11, Step 8 : "Create new connection" changed to "New connection" and the select-connection step added
+
+### Screenshot Updates
+
+- Lab 1, Task 1, Step 1 : Screenshot added as per new UI updates
+- Lab 2, Task 3 : Screenshot updated as per feedback
+- Lab 2, Task 4, Step 1 : Screenshot updated as per feedback and new UI updates
+- Lab 2, Task 5 : Screenshot updated as per new UI updates
+- Lab 2, Task 9 : Screenshot updated as per new UI updates
+- Lab 3, Task 1 : Screenshot updated as per new UI updates
+- Lab 3, Task 3, Step 1 : Screenshot updated as per new UI updates (also used in Lab 6, Task 1)
+- Lab 4, Task 1 : Screenshot updated as per new UI updates
+- Lab 5, Task 1 : Screenshot updated as per new UI updates
+- Lab 7, Task 10, Step 3 : Screenshot updated as per feedback (taken on the lab VM)
+- Lab 7, Task 11, Step 2 : Screenshot added as per feedback
+
+### Testing Notes
+
+- Testing Date: 2026-12-17
+
+### Testing Scope
+
+- Run all labs end to end in the Fabric portal and the lab VM (Power BI Desktop) and confirm every step, label and screenshot matches the current UI.
+
+</details>
+
+<details>
   <summary>2026-12-04</summary>
 
 ## Release Date: 2026-12-04
