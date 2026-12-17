@@ -15,7 +15,46 @@ For any further details or inquiries, feel free to reach out to the CloudLabs su
 
 
 # Release Notes
+<details>
+  <summary>2026-12-17</summary>
 
+## Release Date: 2026-12-17
+
+### Summary of Changes
+
+This release improves the **AI Agents using Microsoft Agent Framework** lab guide by updating instructions to reflect the pre-deployed GPT-5 model, refining the learner experience, and improving content clarity. The updates also include revised verification prompts, updated screenshots, and formatting improvements across the Getting Started page and Labs 01–03.
+
+### Infrastructure Changes
+
+- N/A
+
+### Content Changes
+
+- **Getting Started:** Updated the Lab 01 overview, architecture description, and Microsoft Foundry Models section to reflect the **predeployed GPT-5 model**, and replaced the **Split Window** instructions with the **Hide Guide** feature to align with the current lab experience.
+
+- **Lab 01 – Getting Started with Agents:** Updated the introduction, exercise descriptions, and summary to reflect the predeployed GPT-5 model, renamed Task 2 to **Test the Predeployed Model with the Microsoft Foundry Models SDK**, and added instructions to open `custom_agent.py` using **Open in Integrated Terminal** for easier execution.
+
+- **Lab 02 – Multi-agent Scenarios:** Updated the verification prompt with structured customer and invoice details, revised the invoice-selection note for better clarity, and improved formatting and indentation of instructions, code blocks, notes, and images for better readability.
+
+- **Lab 03:** Corrected image indentation and formatting to maintain consistency throughout the lab guide.
+
+### Screenshot Updates
+
+- **Getting Started:** Refreshed screenshots to reflect the updated Microsoft Foundry experience and **Hide Guide** functionality.
+- **Lab 01:** Added screenshots for the **Open in Integrated Terminal** step and updated existing screenshots to align with the revised instructions.
+- **Labs 02–03:** Updated relevant screenshots and corrected image formatting for consistency.
+- Added **2 new screenshots** and refreshed **8 existing screenshots** across the lab guide.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-17
+
+### Testing Scope
+
+Completed end-to-end testing and validation of the updated lab guide, covering the predeployed GPT-5 model, Microsoft Foundry navigation, agent execution, verification prompts, and invoice-selection workflow. Confirmed that the instructions follow the correct sequence, screenshots reflect the current experience, and formatting is consistent across the Getting Started page and Labs 01–03.
+
+---
+</details>
 <details>
   <summary>2026-11-25</summary>
 
