@@ -18,6 +18,36 @@ This repository contains detailed notes about the latest updates and modificatio
 # Release Notes
 
 <details>
+  <summary>2026-12-18</summary>
+
+## Release Date: 2026-12-18
+
+### Summary of Changes
+Updated the Microsoft Copilot Studio guide to align with the current portal experience. Improved instructions, updated terminology, clarified billing information, and refreshed screenshots for better learner understanding.
+
+### Infrastructure Changes
+- No infrastructure changes.
+
+### Content Changes
+- **Getting Started:** Updated the three agent harnesses, Copilot Credits billing information, connector count (1,500+), and Hide feature instructions.
+- **Lab 01:** Updated the agent harness comparison, portal references, and guidance on preview upgrades.
+- **Lab 02:** Updated topic creation instructions, Greeting topic navigation, and Monitor overview.
+- **Lab 03:** Clarified variable configuration, generative answers settings, and testing instructions.
+- **Lab 04:** Updated agent naming, model selection guidance, and Settings instructions.
+- **Lab 05:** Updated tool configuration, forecast testing prompts, and troubleshooting notes.
+- Standardized terminology by replacing outdated bot/chatbot references with agent.
+
+### Screenshot Updates
+- Added 1 new screenshot and refreshed 20 existing screenshots across the Getting Started page and Labs 02, 04, and 05.
+
+### Testing Notes
+- **Testing Date:** 2026-12-07
+- Validated the updated lab instructions against the current Copilot Studio portal.
+- Verified step sequencing, screenshots, terminology, and formatting.
+
+---
+</details>
+<details>
   <summary>2026-12-07</summary>
 
 ## Release Date: 2026-12-07
@@ -30,7 +60,7 @@ Tested Lab end to end in the current Copilot Studio portal. Updated steps, notes
 
 VM size changed from Standard_B2s to Standard_D2s_V5 
 
-## Content Changes
+### Content Changes
 - **Lab 02:**
   - Fixed the step numbering in Task 1. The step now says to select the **Greeting** topic.
   - Updated the overflow tab notes to include **+5**.
