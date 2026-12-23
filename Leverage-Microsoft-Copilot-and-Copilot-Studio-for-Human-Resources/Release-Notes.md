@@ -16,6 +16,51 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 In this section, we will track and list each change introduced in the latest release:
+
+<details>
+
+<summary>2026-12-23</summary>
+
+## Release Date: 2026-12-23
+
+### Summary of Changes
+
+Updated the **Leverage Microsoft Copilot and Copilot Studio for Human Resource** lab guides based on 32 review feedback items and live testing of the Pre-Requisites and Labs 01-04. The update includes current product names, corrected prompts and agent flow steps, a redrawn architecture diagram, refreshed screenshots, and lab file names that match the lab numbers.
+
+### Infrastructure Changes
+
+* NA
+
+### Content Changes
+
+* Updated the sign-in address in the Pre-Requisites to **copilot.cloud.microsoft** and clarified that a **Contoso Policies** folder is added to the document library.
+* Replaced **M365 Copilot** with **Microsoft Copilot**, and **Power Automate flows** with **agent flows**, in the lab steps.
+* Updated the prompts in Lab 01 and Lab 03 to use the full SharePoint site name with the deployment ID.
+* Corrected the escalation flow inputs, email subject, and email body in Lab 01, and separated the Word document prompt and download steps.
+* Updated the Lab 02 title and replaced two prompts with questions based on topics the HR documents cover.
+* Rewrote the **Schedule interviews** task in Lab 03 to end with a table of suggested slots, and clarified the Microsoft Forms steps.
+* Added notes for new pop-ups, the grayed-out **New Agent flow** option, and the agent **Refresh** banner.
+* Renamed the lab files and the Lab 04 image folder to match the lab numbers, and updated **masterdoc.json**.
+* Corrected typing errors and updated the **Last Updated/Tested Date** on the Getting Started page.
+
+### Screenshot Updates
+
+* Added **4 new screenshots** to support new notes and steps.
+* Updated **44 existing screenshots** across the Getting Started page, Pre-Requisites, and Labs 01-04, including stronger blurring of IDs and usernames in some of them.
+* Redrew the workshop **architecture diagram** with current Microsoft product icons and lab numbers.
+
+### Testing Notes
+* **Testing Date**: 2026-12-23
+
+### Testing Scope
+
+* Performed live testing of the Pre-Requisites and Labs 01–04 with one lab user while updating the guide.
+* Verified instructions, prompts, and notes against the current Microsoft Copilot, Copilot Studio, SharePoint, Outlook, Word, PowerPoint, Forms, and Teams experience.
+
+---
+
+</details>
+
 <details>
 
 <summary>2026-12-07</summary>
