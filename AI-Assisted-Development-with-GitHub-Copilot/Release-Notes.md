@@ -17,6 +17,57 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>  
+  <summary>2026-12-23</summary>
+
+## Release Date: 2026-12-23
+
+### Summary of Changes
+
+Updated the lab guide with the review feedback, and refreshed steps and screenshots that no longer matched the current VS Code, GitHub, and GitHub Copilot interface.
+
+### Infrastructure Changes
+
+- No infrastructure changes in this release.
+
+### Content Changes
+
+- Updated the architecture diagram, custom agent wording, and support details in Getting Started.
+- Updated the Copilot plan, Ask Mode, and Plan Mode descriptions in Exercise 1.
+- Updated the **Set Agent** steps and model selection steps to match the current Copilot Chat panel.
+- Revised the steps to run and stop the application server in Exercise 2.
+- Clarified the Azure credentials, workflow annotations, GitHub CLI sign-in, and deployment steps in Exercise 4.
+- Clarified where to save custom agent files, and updated the agent model to Claude Opus 5.5 in Exercises 5 and 6.
+- Added file read access to the security-review agent in Exercise 5.
+- Added the **Local** session step in Exercise 6 so that the agent handoff buttons appear.
+- Simplified the steps to draft and create a GitHub issue in Exercise 7.
+
+### Screenshot Updates
+
+- Refreshed screenshots across the lab guide to reflect the current interface.
+- Matched the numbers and highlights in screenshots to the steps.
+- Blurred sensitive details, such as lab IDs and account information.
+- Updated screenshots related to:
+  - Architecture diagram
+  - Agent selection and Agent Customizations editor
+  - Application server output
+  - Service principal details and GitHub repository secrets
+  - GitHub CLI and workflow runs
+  - Custom agent and instruction file creation
+  - Agent handoff workflow
+  - GitHub issue creation
+
+### Testing Notes
+
+- Testing Date: 2026-12-23
+
+### Testing Scope
+
+Tested Exercises 1 to 7 in the lab environment. Verified the GitHub Copilot setup, application build, Microsoft Foundry integration, Azure deployment through GitHub Actions, custom agents and instruction files, agent handoffs, and the GitHub issue and pull request workflow. Compared the instructions and screenshots with the current interface and updated them where they did not match.
+
+---
+</details>
+
+<details>  
   <summary>2026-12-01</summary>
 
 ## Release Date: 2026-12-01
@@ -59,8 +110,6 @@ Validated the updated VS Code installation and GitHub Copilot workflows against 
 
 ---
 </details>
-
-
 
 <details>
   <summary>2026-11-10</summary>
