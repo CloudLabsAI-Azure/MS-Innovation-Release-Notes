@@ -16,6 +16,49 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-24</summary>
+
+## Release Date: 2026-12-24
+
+### Summary of Changes 
+
+Updated Getting Started and Exercises 1 to 6 to match the current lab environment, notebooks, and portal UI. Addressed 32 feedback items and fixed the issues found during end-to-end testing. Added notes to help with common errors, and refreshed the screenshots across the lab.
+
+### Infrastructure Changes
+
+- N/A
+
+### Content Changes
+
+- Updated product, SDK, role, and model names to match the latest terminology.
+- Removed references to features the lab does not cover: Azure Functions, multimodal, and evaluation.
+- Updated steps, button names, and expected outputs to match the current Azure portal, Foundry portal, VS Code, and notebooks.
+- Exercise 5: removed the tracing session step that could not be completed, and added a step to view traces in the Foundry portal.
+- Added notes for sign-in timeouts, portal pop-ups, and viewing an agent before deleting it.
+- Replaced the old support mailbox with the Help tab and live chat.
+
+### Screenshot Update
+
+- Updated 201 screenshots and added 1 new screenshot.
+- Applied consistent borders, highlights, and step numbers, and hid IDs, usernames, and keys.
+- Added missing alt text for screenshots.
+
+### Testing Notes
+
+- **Testing Date**: 2026-12-24
+
+### Testing Scope 
+
+- Tested Getting Started and Exercises 1 to 6 end to end in the lab environment, and corrected the guide during the test.
+- Ran all the notebooks used in Exercises 1 to 6 successfully.
+- Confirmed the Exercise 1 Validate button returns a success message.
+- Checked links, images, alt text, and formatting in the final files.
+
+---
+
+</details>
+
+<details>
   <summary>2026-12-09</summary>
 
 ## Release Date: 2026-12-09
