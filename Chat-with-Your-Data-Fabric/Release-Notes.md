@@ -17,6 +17,50 @@ This Page contains detailed notes about the latest updates and modifications mad
 
 ## Release Notes
 <details>
+<summary>2026-12-24</summary>
+
+Release Date: 2026-12-24
+
+**Summary of Changes**
+Updated the lab after a full end-to-end test. Fixed the Lab 01 agent error, updated the steps to match the current Microsoft Fabric, Copilot Studio, and Teams interfaces, refreshed screenshots, and redesigned the Getting Started page with an animated architecture diagram and guided tour.
+
+**Infrastructure Changes**
+
+* Replaced the retired Fabric data agent tool with the Fabric IQ tool in the agent setup script (`04_create_agent.py`). This fixes the "A user error occurred while executing a tool call" error in Lab 01 Task 3.
+* Updated the `azure-ai-projects` package from 2.1.0 to 2.4.0.
+
+**Content Changes**
+
+* **Getting Started:** Added an animated architecture diagram, a components table, and three short tours of the lab interface. Removed the outdated environment instructions.
+* **Lab 01:**
+  * Task 1: Updated the workspace creation steps and replaced the hardcoded Workspace ID with a placeholder.
+  * Task 2: Corrected the `azd up` prompts and deployment times, added a note about running only one `az login` at a time, and fixed a note that displayed as code and restarted the step numbering.
+  * Task 3: Corrected the command to exit the chat (`quit`), clarified the Retail and Insurance steps.
+* **Lab 02:**
+  * Task 1: Updated the Lakehouse selection and Publish steps, and added a note for the "Standard runtime supports up to 25 tables" pop-up.
+  * Task 2: Renamed the agent to **Contoso Retail Sales Agent**, updated the Copilot Studio steps, and added notes for the license message, existing connections, and hidden menu options.
+
+**Screenshot Updates**
+
+* **Getting Started:** Added 1 animated architecture diagram and 3 tour GIFs.
+* **Lab 01:** Updated screenshots covering Fabric sign-in and workspace creation, GitHub and Codespaces setup, Azure sign-in, `azd up` deployment, the solution build, agent testing, and one admin consent step.
+* **Lab 02:** Updated screenshots covering Fabric data agent creation, publishing and testing, Copilot Studio agent setup and Fabric connection, and publishing to and testing in Microsoft Teams.
+
+**Testing Notes**
+
+* Testing Date: 2026-12-23
+
+**Testing Scope**
+
+* Verified the Lab 01 agent fix in a new environment. The agent answered all sample questions correctly with no manual changes.
+* Validated the updated steps, navigation labels, and screenshots against the current interfaces.
+* Confirmed in the lab guide preview that all pages, images, code blocks, and step numbers display correctly.
+
+---
+
+</details>
+
+<details>
 <summary>2026-12-10</summary>
 
 Release Date: 2026-12-10
