@@ -18,6 +18,72 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+<summary>2026-12-29</summary>
+
+## Release Date: 2026-12-29
+
+### Summary of Changes
+
+Updated the lab deployment files, lab guide, and lab notebooks based on Microsoft Ignite 2026 updates and an end-to-end test of the lab. Azure AI Search is now referred to as Foundry IQ (Azure AI Search), the Getting Started page has been redesigned, and outdated screenshots have been replaced.
+
+### Infrastructure Changes
+
+**ARM Template**
+- Upgraded the chat model to `gpt-5.5` (version 2026-04-24), ahead of the earlier `gpt-5` version retiring on 9 February 2027.
+- Removed the `gpt-5-mini` deployment, which the lab does not need.
+
+**Lab Files Package**
+- Refreshed the package with the tested notebooks.
+- Corrected two notebook file names to match the lab guide.
+- Fixed the `.env` path in three Exercise 2 notebooks.
+
+### Lab Code Changes
+- Fixed the MCP notebook so that queries use the created agent.
+- Fixed the `top_p` error in the middleware notebook.
+- Set the default model name to match the deployment (`gpt-5`).
+- Updated the multi-agent notebook to the Python pipeline.
+- Applied the Foundry IQ naming in the notebooks and README.
+- Removed the OpenTelemetry objective from the basics notebook.
+- Added optional cleanup cells, commented out, at the end of notebooks.
+
+### Content Changes
+
+**Getting Started**
+- Redesigned the lab environment section with three animated tours.
+- Updated the component descriptions, repository structure image, and title ("Agent Frameworks").
+
+**Exercise 1**
+- Task 1: Added Azure CLI sign-in (`az login`) steps.
+- Task 2: Updated the step for opening the project from **All resources**.
+- Task 4: Renamed to **Foundry IQ (Azure AI Search) + Foundry Agent Service**.
+- Task 5: Renamed to **Grounding with Bing Search**.
+- Task 6: Rewritten as a Python multi-agent pipeline instead of a YAML-based workflow.
+- Task 7: Corrected the heading and objective.
+- Task 9: Clarified where to paste the connection ID and added a production approval note.
+- Updated notebook section references and fixed step numbering, dashes and spacing.
+
+**Exercise 2**
+- Task 1: Updated the kernel selection step and added a note if **.venv** isn't listed.
+- Task 1: Removed the note about the `False` output, as the cell now returns `True`.
+- Tasks 2 and 3: Updated workflow run time to about 5-10 minutes.
+
+**Exercise 3**
+- Task 1: Merged the Step 7 and Test 1 instructions.
+- Task 2: Added a note on multi-turn and custom rubric evaluators.
+
+### Screenshot Updates
+- Replaced screenshots where the UI, folder names or service names had changed.
+- Blurred deployment IDs and other sensitive values.
+
+### Testing Notes
+- **Testing Date:** 2026-12-28
+
+### Testing Scope
+- Ran all three exercises end to end; all passed.
+- Telemetry, agent evaluation and tool call accuracy checks passed.
+</details>
+
+<details>
 <summary>2026-12-01</summary>
 
 ## Release Date: 2026-12-01
