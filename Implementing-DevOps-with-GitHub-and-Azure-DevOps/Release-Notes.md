@@ -16,6 +16,46 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+<summary>2026-12-28</summary>
+
+## Release Date: 2026-12-28
+
+## Summary of Changes
+
+Updated the Lab Guide for **Implementing DevOps with GitHub and Azure DevOps** to apply all 30 review feedback items, match the current Azure, GitHub, and Azure DevOps UI, and improve clarity and consistency across the getting-started guide and Labs 1 to 5.
+
+## Infrastructure Changes
+
+- added a parameter file because in Rg2 selenium vm passward was hard codded.
+- created a new custom lab validation.
+- In RG - 02 vm sku changed from Standard D2_v2 to Standard D2S_V5
+
+## Content Changes
+
+- **Getting Started:** Updated the layout instructions, image descriptions, and architecture diagram.
+- **Lab 1:** Removed the Azure CLI device code sign-in steps, corrected the resource group name, and clarified the secret, workflow, and quota instructions.
+- **Lab 2:** Removed the paid parallel job step, replaced the hard-coded password with inject keys, and updated the agent, pipeline, and release steps.
+- **Lab 3:** Corrected the pipeline trigger block and path, and updated the pull request steps.
+- **Lab 4:** Updated the region, App Service plan, and web app commands, clarified the approval and gate settings, and rewrote the steps that check the release gate.
+- **Lab 5:** Clarified the Mend Bolt task and its YAML alignment, and added a step to revoke the token.
+
+## Screenshot Updates
+
+- Updated 84 existing images across the guide, including the architecture diagram.
+- Added 3 new screenshots for the Lab 4 release gate steps.
+- Hid IDs, subscription names, and account names in the updated screenshots, and set the red highlight boxes to 3 px.
+
+## Testing Notes
+
+- **Testing Date:** 2026-12-28
+
+## Testing Scope
+
+- Tested Labs 1 to 5 in a live CloudLabs environment and compared the steps and screenshots with the current UI.
+
+</details>
+
+<details>
 <summary>2026-12-07</summary>
 
 ## Release Date: 2026-12-07
@@ -53,7 +93,6 @@ Updated the Lab Guide for **Implementing DevOps with GitHub and Azure DevOps** t
 - Reviewed the updated architecture diagram and supporting images.
 
 </details>
-
 
 <details>
 <summary>2026-11-04</summary>
