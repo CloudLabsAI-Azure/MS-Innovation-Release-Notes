@@ -27,7 +27,8 @@ Updated the Lab Guide for **Implementing DevOps with GitHub and Azure DevOps** t
 ## Infrastructure Changes
 
 - added a parameter file because in Rg2 selenium vm passward was hard codded.
-
+- created a new custom lab validation.
+- In RG - 02 vm sku changed from Standard D2_v2 to Standard D2S_V5
 
 ## Content Changes
 
