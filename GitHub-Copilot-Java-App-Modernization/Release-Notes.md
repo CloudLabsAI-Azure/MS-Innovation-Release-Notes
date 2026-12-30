@@ -14,6 +14,54 @@ This Page contains detailed notes about the latest updates and modifications mad
 `For any further details or inquiries, feel free to reach out to the CloudLabs support team. Email Support: cloudlabs-support@spektrasystems.com`
 
 # Release Notes
+
+<details>
+  <summary>2026-12-30</summary>
+
+## Release Date: 2026-12-30
+
+### Summary of Changes
+
+Updated the GitHub Copilot Java App Modernization Workshop to match the current GitHub Copilot, VS Code, and Azure experiences. The release corrects steps that no longer matched the live screens, refreshes the screenshots, and adds short notes for pop-ups, wait times.
+
+### Infrastructure Changes
+
+- NA
+
+### Content Changes
+
+- Updated the product name from **GitHub Copilot App Modernization** to **GitHub Copilot modernization**.
+- Replaced the **Split Window** instructions with the new **Layout** icon options and updated the zoom instructions.
+- Updated the GitHub and Microsoft sign-in steps, including single sign-on and the Temporary Access Pass.
+- Updated the model-selection steps to use **Claude Sonnet 5.6**.
+- Updated the assessment steps to match the current **QuickStart** view and assessment dialog.
+- Updated the Java upgrade steps to match the current **Java 25** and **Spring Boot 3.5.x** prompts.
+- Updated the modernization planning questions and added the **Review** and **Submit** step.
+- Updated the steps for reviewing code changes with **View All Edits**.
+- Updated the custom skill and containerization steps.
+- Updated the AKS deployment questions, Azure sign-in steps, and the **Services, gateways and ingresses** page name.
+
+### Screenshot Updates
+
+- Replaced 6 Getting Started images.
+- Updated 77 lab screenshots and added 2 new ones: the WSL welcome window and the GitHub sign-in pop-up.
+- Redrew the text in the lab screenshots from the original captures to make it sharper.
+- Blurred user, tenant, subscription, and resource IDs, and updated the alt text.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-30
+
+### Testing Scope
+
+- Tested Tasks 1 to 7 end to end while updating the guide, including a live test of the application on AKS.
+- Verified authentication, assessment, upgrade, modernization, containerization, and deployment workflows.
+- Checked the links, image references, step sequence, and formatting.
+
+---
+
+</details>
+
 <details>
   <summary>2026-10-26</summary>
 
