@@ -16,6 +16,52 @@ This Page contains detailed notes about the latest updates and modifications mad
 # Release Notes
 
 <details>
+  <summary>2026-12-30</summary>
+
+## Release Date: 2026-12-30
+
+### Summary of Changes
+
+Added two new labs, **Lab 8: Skills** and **Lab 9: Custom Agents**, and updated all existing labs to match the current GitHub Copilot experience in VS Code and on GitHub. All 9 labs were tested end-to-end. This release also solves the failing `npm run lint` command and redesigns the lab environment section in Lab 1.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+**New labs**
+
+- **Lab 8 (Skills):** Learners create two reusable Skills, `dev-qa` for unit testing and `dev-front` for frontend development, and apply them to the same component.
+- **Lab 9 (Custom Agents):** Learners create two Custom Agents, `dev-front-ag` and `dev-qa-ag`, that use these Skills. The frontend agent implements a change and delegates the testing to the QA agent.
+
+**Updates to existing labs**
+
+- **Lab 1:** Replaced "Logging into the Lab Environment" with "Lab environment at a glance", which has three short animated tours.
+- **Lab 2:** Updated the steps for agent selection, agent modes, and the model picker.
+- **Lab 3:** Updated the permission steps (**Manual permissions**, **Allow all**) and corrected the step numbering.
+- **Lab 4:** Clarified the plan review steps. Added a step to create the ESLint configuration file that is missing from the template repository, so that `npm run lint` works.
+- **Lab 5:** Moved the GitHub CLI sign-in before the step where Copilot creates the issue. Updated the Agents tab steps.
+- **Lab 6:** Rewrote the setup of the GitHub and Microsoft Learn MCP Servers, because the previous steps no longer worked in Copilot sessions.
+- **Lab 7:** Replaced the removed **Generate With AI** steps with `/init` and prompts. Added the steps to convert a prompt file to a Skill.
+
+### Screenshot Updates
+
+- Replaced outdated screenshots in Labs 1 to 7 to show the current Copilot Chat, permissions, MCP, and GitHub pages.
+- Added screenshots for the new Labs 8 and 9, captured at a higher resolution so that the text and code are easy to read.
+- Added animated tours of the VM toolbar, the guide options, and the Environment and Help tabs in Lab 1.
+- Updated the page navigation images to show all 9 pages.
+- Matched the numbered callouts to the steps, and blurred deployment IDs and usernames.
+
+### Testing Notes
+
+- **Testing Date:** 2026-12-29
+- **Testing Scope:** Ran Labs 1 to 9 in a live environment, including the optional tasks. After the guide updates, all labs could be completed.
+---
+</details>
+
+
+<details>
   <summary>2026-12-04</summary>
 
 ## Release Date: 2026-12-04
